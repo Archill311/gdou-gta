@@ -1,0 +1,10 @@
+# Keep real payment artwork outside the repository.
+/art/support/
+/media/support/
+wechat.*
+weixin.*
+alipay.*
+combined.*
+*收款码*
+*打赏码*
+*赞赏码*

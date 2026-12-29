@@ -4,7 +4,7 @@
 
 在广东海洋大学湖光校区骑电驴、坐环校车，和舍友拍合照。手机、电脑打开网页就能玩，最多 8 人联机。
 
-[![广东海洋大学南门](https://gta-gdou.sunlitice512.chatgpt.site/gallery/play/gate-8eaf7e4b8816.jpg)](https://123.207.47.194/)
+[![广东海洋大学南门](media/gate.jpg)](https://123.207.47.194/)
 
 ## 怎么玩
 
@@ -14,7 +14,7 @@
 
 **双人骑行**　点「找电动车」，跟着小地图上的橙点去取车。上车后先停稳，朋友走到车旁点「坐后座」就能上来。让坐后排的负责指路。
 
-![两个人骑一辆电驴经过南门](https://gta-gdou.sunlitice512.chatgpt.site/gallery/play/ride-1608b4613e6a.gif)
+![两个人骑一辆电驴经过南门](media/ride.gif)
 
 **环校车**　打开地图看线路，到站牌旁等车。想看湖就换到靠窗的位置。点「预约下车」，到下一站停稳后会自动下车。
 
@@ -22,7 +22,7 @@
 
 | 广学楼（主楼） | 中心广场 · 图海楼 |
 | :---: | :---: |
-| ![广学楼正面](https://gta-gdou.sunlitice512.chatgpt.site/gallery/play/guangxue-ded36566251d.jpg) | ![中心广场全景](https://gta-gdou.sunlitice512.chatgpt.site/gallery/play/square-dc0b9e50dd2b.jpg) |
+| ![广学楼正面](media/guangxue.jpg) | ![中心广场全景](media/square.jpg) |
 
 ## 几个好用的设置
 
@@ -40,9 +40,9 @@
 
 ## 找彩蛋
 
-![介绍一下广东海洋大学](https://gta-gdou.sunlitice512.chatgpt.site/gallery/play/screen-28c0f264dafb.gif)
+![介绍一下广东海洋大学](media/screen.gif)
 
-![毕业合照](https://gta-gdou.sunlitice512.chatgpt.site/gallery/play/graduation-fd85bbe2be1c.gif)
+![毕业合照](media/graduation.gif)
 
 ## 请奶蛙喝奶茶
 
